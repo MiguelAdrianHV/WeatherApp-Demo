@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": 10.99,
+    "lat": 44.34
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 276.85,
+    "feels_like": 273.93,
+    "temp_min": 273.82,
+    "temp_max": 276.85,
+    "pressure": 1014,
+    "humidity": 77,
+    "sea_level": 1014,
+    "grnd_level": 945
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 3.22,
+    "deg": 199,
+    "gust": 5.08
+  },
+  "clouds": {
+    "all": 0
+  },
+  "dt": 1767055953,
+  "sys": {
+    "type": 2,
+    "id": 2004688,
+    "country": "IT",
+    "sunrise": 1767077504,
+    "sunset": 1767109507
+  },
+  "timezone": 3600,
+  "id": 3163858,
+  "name": "Zocca",
+  "cod": 200
+}
